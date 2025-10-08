@@ -1,9 +1,13 @@
 import { SonioxClient } from '@soniox/speech-to-text-web';
 
-const apiKey = '<SONIOX_API_KEY|TEMP_API_KEY>';
+const apiKey = import.meta.env.VITE_SONIOX_API_KEY;
+
+if (!apiKey) {
+  throw new Error('Missing VITE_SONIOX_API_KEY environment variable.');
+}
 
 const sonioxClient = new SonioxClient({
-  apiKey: apiKey,
+  apiKey,
 });
 
 document.querySelector('#app').innerHTML = `
@@ -27,7 +31,7 @@ document.getElementById('startButton').onclick = () => {
   finalTokens.textContent = '';
 
   sonioxClient.start({
-    model: 'stt-rt-preview',
+    model: 'stt-rt-preview-v2',
 
     onStarted: () => {
       console.log('Transcribe started');

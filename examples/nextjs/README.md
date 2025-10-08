@@ -54,7 +54,7 @@ const sonioxClient = new SonioxClient({
   },
 });
 sonioxClient.start({
-  model: 'stt-rt-preview',
+  model: 'stt-rt-preview-v2',
 });
 ```
 
@@ -64,7 +64,7 @@ To enable live translation, you can pass a `TranslationConfig` object to the `st
 
 ```ts
 sonioxClient.start({
-  model: 'stt-rt-preview',
+  model: 'stt-rt-preview-v2',
 
   // Translate everything to English
   translation: {
@@ -80,7 +80,7 @@ You can enable two-way translation in a similar way:
 
 ```ts
 sonioxClient.start({
-  model: 'stt-rt-preview',
+  model: 'stt-rt-preview-v2',
 
   // Translate everything to German
   translation: {

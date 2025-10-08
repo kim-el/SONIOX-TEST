@@ -46,7 +46,7 @@ export default function useTranscribe({ apiKey, translationConfig, onStarted, on
     // are transcribing or translating. For translation we also set if it is
     // one-way or two-way.
     sonioxClient.current?.start({
-      model: 'stt-rt-preview',
+      model: 'stt-rt-preview-v2',
       enableLanguageIdentification: true,
       enableSpeakerDiarization: true,
       enableEndpointDetection: true,

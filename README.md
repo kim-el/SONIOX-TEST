@@ -40,7 +40,7 @@ const sonioxClient = new SonioxClient({
 
 sonioxClient.start({
   // Select the model to use.
-  model: 'stt-rt-preview',
+  model: 'stt-rt-preview-v2',
 
   // Set language hints when possible to significantly improve accuracy.
   languageHints: ['en', 'es'],
@@ -150,7 +150,7 @@ source.connect(audioContext.destination); // Connect to playback
 
 // Start transcription
 sonioxClient.start({
-  model: 'stt-rt-preview',
+  model: 'stt-rt-preview-v2',
   stream: destination.stream,
 
   onFinished: () => {
@@ -253,7 +253,7 @@ sonioxClient.start({
   // Soniox Real-Time API parameters
 
   // Real-time model to use. See models: https://soniox.com/docs/stt/models
-  model: 'stt-rt-preview',
+  model: 'stt-rt-preview-v2',
 
   // Audio format to use and related fields.
   // See audio formats: https://soniox.com/docs/stt/rt/real-time-transcription#audio-formats
